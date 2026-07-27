@@ -1,0 +1,10 @@
+streamlit
+streamlit-webrtc
+mediapipe
+opencv-python
+pandas
+groq
+gtts
+python-dotenv
+av
+numpy<2.0.0
